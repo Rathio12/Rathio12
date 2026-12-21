@@ -203,7 +203,6 @@ const neeon = {
 <a href="https://discordapp.com/users/neon.real"><img src="https://img.shields.io/badge/Discord-neon.real-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d0221" /></a>
 <a href="https://luwan.io"><img src="https://img.shields.io/badge/luwan.io-Website-a855f7?style=for-the-badge&labelColor=0d0221" /></a>
 <a href="https://corlbot.net"><img src="https://img.shields.io/badge/CorlBot-corlbot.net-a855f7?style=for-the-badge&labelColor=0d0221" /></a>
-<a href="https://ko-fi.com/derechtealec"><img src="https://img.shields.io/badge/Ko--fi-support-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white&labelColor=0d0221" /></a>
 <a href="https://github.com/Rathio12"><img src="https://img.shields.io/badge/GitHub-Rathio12-7c3aed?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0221" /></a>
 
 <br/>
