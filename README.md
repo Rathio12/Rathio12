@@ -129,7 +129,7 @@ const neeon = {
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:0d0221,50:3b0764,100:0d0221&text=LUWANIO%20%26%20CORLBOT&fontColor=e9d5ff&fontSize=20&fontAlignY=52&stroke=7c3aed&strokeWidth=1" width="100%" alt="LUWANIO%20%26%20CORLBOT" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:0d0221,50:3b0764,100:0d0221&text=BRANDS&fontColor=e9d5ff&fontSize=20&fontAlignY=52&stroke=7c3aed&strokeWidth=1" width="100%" alt="BRANDS" />
 
 <br/>
 
