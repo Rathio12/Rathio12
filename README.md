@@ -121,8 +121,27 @@ const neeon = {
       <sub>Space Engineers blueprint viewer and cost calculator</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Rathio12/Ticket-Tool"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Rathio12&repo=Ticket-Tool&bg_color=0a0612&border_color=4c1d95&title_color=c084fc&text_color=e9d5ff&icon_color=a855f7" alt="Ticket-Tool" /></a><br/>
-      <sub>Ticket tool</sub>
+      <a href="https://github.com/Rathio12/OpenModmail"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Rathio12&repo=OpenModmail&bg_color=0a0612&border_color=4c1d95&title_color=c084fc&text_color=e9d5ff&icon_color=a855f7" alt="OpenModmail" /></a><br/>
+      <sub>Self-hosted Discord modmail and support platform</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:0d0221,50:3b0764,100:0d0221&text=LUWANIO%20%26%20CORLBOT&fontColor=e9d5ff&fontSize=20&fontAlignY=52&stroke=7c3aed&strokeWidth=1" width="100%" alt="LUWANIO%20%26%20CORLBOT" />
+
+<br/>
+
+<table align="center">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://luwan.io"><img src="https://img.shields.io/badge/luwan.io-LuwanIO-7c3aed?style=for-the-badge&labelColor=0d0221" alt="LuwanIO" /></a><br/>
+      <sub>LuwanIO: where I work as a software developer</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://corlbot.net"><img src="https://img.shields.io/badge/corlbot.net-CorlBot-a855f7?style=for-the-badge&labelColor=0d0221" alt="CorlBot" /></a><br/>
+      <sub>CorlBot: my own Discord bot project</sub>
     </td>
   </tr>
 </table>
@@ -183,6 +202,8 @@ const neeon = {
 
 <a href="https://discordapp.com/users/neon.real"><img src="https://img.shields.io/badge/Discord-neon.real-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d0221" /></a>
 <a href="https://luwan.io"><img src="https://img.shields.io/badge/luwan.io-Website-a855f7?style=for-the-badge&labelColor=0d0221" /></a>
+<a href="https://corlbot.net"><img src="https://img.shields.io/badge/CorlBot-corlbot.net-a855f7?style=for-the-badge&labelColor=0d0221" /></a>
+<a href="https://ko-fi.com/derechtealec"><img src="https://img.shields.io/badge/Ko--fi-support-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white&labelColor=0d0221" /></a>
 <a href="https://github.com/Rathio12"><img src="https://img.shields.io/badge/GitHub-Rathio12-7c3aed?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0221" /></a>
 
 <br/>
