@@ -137,7 +137,7 @@
 <br/>
 
 <!-- connect4:start -->
-<img src="./game/board-1-0.svg" width="100%" alt="Connect Four board" />
+<img src="./game/board-1-1.svg" width="100%" alt="Connect Four board" />
 
 <br/>
 
