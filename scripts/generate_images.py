@@ -17,8 +17,8 @@ EXTRA_REPOS = [("VanillaPlusPlus", "VPP-Admin-Tools")]
 DAYS = 31
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
-BG, BORDER, TEXT, MUTED = "#0a0612", "#4c1d95", "#e9d5ff", "#8b7bb5"
-ACCENT, ACCENT2, TITLE = "#a855f7", "#7c3aed", "#c084fc"
+BG, BORDER, TEXT, MUTED = "#1a1b27", "#1e3a8a", "#e0e7ff", "#8a9cc8"
+ACCENT, ACCENT2, TITLE = "#a78bfa", "#7c9cfb", "#67e8f9"
 FONT = "'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif"
 
 
@@ -163,7 +163,7 @@ def trophies_svg(s):
         name, t = tier(val, steps)
         x = i * (cw + gap)
         glow = [0.15, 0.3, 0.5, 0.75, 1][t]
-        col = ["#4c1d95", "#6d28d9", "#7c3aed", "#a855f7", "#d8b4fe"][t]
+        col = ["#475069", "#60a5fa", "#7c9cfb", "#67e8f9", "#a78bfa"][t]
         cards += f'''<g transform="translate({x},0)">
 <rect x=".5" y=".5" width="{cw-1}" height="{ch-1}" rx="8" fill="{BG}" stroke="{col}" stroke-opacity="{max(glow,.4)}"/>
 <text x="{cw/2}" y="22" text-anchor="middle" font-size="12" font-weight="600" fill="{TITLE}">{label}</text>
