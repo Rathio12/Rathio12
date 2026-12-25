@@ -33,7 +33,7 @@
 <rect x="-3" y="7" width="6" height="7" stroke="none"/>
 <rect x="-10" y="14" width="20" height="4" rx="1.5" stroke="none"/>
 </g>
-<text x="59.0" y="104" text-anchor="middle" font-size="22" font-weight="700" fill="#e0e7ff">308</text>
+<text x="59.0" y="104" text-anchor="middle" font-size="22" font-weight="700" fill="#e0e7ff">311</text>
 <text x="59.0" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#7c9cfb" letter-spacing="2">RANK B</text>
 </g><g transform="translate(384,0)">
 <rect x=".5" y=".5" width="117" height="149" rx="8" fill="#1a1b27" stroke="#60a5fa" stroke-opacity="0.4"/>
@@ -69,7 +69,7 @@
 <rect x="-3" y="7" width="6" height="7" stroke="none"/>
 <rect x="-10" y="14" width="20" height="4" rx="1.5" stroke="none"/>
 </g>
-<text x="59.0" y="104" text-anchor="middle" font-size="22" font-weight="700" fill="#e0e7ff">2</text>
+<text x="59.0" y="104" text-anchor="middle" font-size="22" font-weight="700" fill="#e0e7ff">3</text>
 <text x="59.0" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#60a5fa" letter-spacing="2">RANK C</text>
 </g><g transform="translate(768,0)">
 <rect x=".5" y=".5" width="117" height="149" rx="8" fill="#1a1b27" stroke="#7c9cfb" stroke-opacity="0.5"/>
