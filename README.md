@@ -132,30 +132,6 @@
 
 <br/><br/>
 
-<img src="./ascii/play.svg" width="100%" alt="Play" />
-
-<br/>
-
-<!-- connect4:start -->
-<img src="./game/board-1-1.svg" width="100%" alt="Connect Four board" />
-
-<br/>
-
-<a href="https://github.com/Rathio12/Rathio12/issues/new?title=connect4%3A+drop+1&body=Just+press+Create.+The+board+updates+in+about+a+minute."><img src="./game/col-1.svg" alt="Drop in column 1" /></a>
-<a href="https://github.com/Rathio12/Rathio12/issues/new?title=connect4%3A+drop+2&body=Just+press+Create.+The+board+updates+in+about+a+minute."><img src="./game/col-2.svg" alt="Drop in column 2" /></a>
-<a href="https://github.com/Rathio12/Rathio12/issues/new?title=connect4%3A+drop+3&body=Just+press+Create.+The+board+updates+in+about+a+minute."><img src="./game/col-3.svg" alt="Drop in column 3" /></a>
-<a href="https://github.com/Rathio12/Rathio12/issues/new?title=connect4%3A+drop+4&body=Just+press+Create.+The+board+updates+in+about+a+minute."><img src="./game/col-4.svg" alt="Drop in column 4" /></a>
-<a href="https://github.com/Rathio12/Rathio12/issues/new?title=connect4%3A+drop+5&body=Just+press+Create.+The+board+updates+in+about+a+minute."><img src="./game/col-5.svg" alt="Drop in column 5" /></a>
-<a href="https://github.com/Rathio12/Rathio12/issues/new?title=connect4%3A+drop+6&body=Just+press+Create.+The+board+updates+in+about+a+minute."><img src="./game/col-6.svg" alt="Drop in column 6" /></a>
-<a href="https://github.com/Rathio12/Rathio12/issues/new?title=connect4%3A+drop+7&body=Just+press+Create.+The+board+updates+in+about+a+minute."><img src="./game/col-7.svg" alt="Drop in column 7" /></a>
-
-<br/>
-
-<sub>Pick a column, then press Create on the issue. The bot answers in about a minute.</sub>
-<!-- connect4:end -->
-
-<br/><br/>
-
 <img src="./ascii/stats.svg" width="100%" alt="Stats" />
 
 <br/>

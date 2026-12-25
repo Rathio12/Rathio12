@@ -136,5 +136,5 @@ OUT.mkdir(exist_ok=True)
 footer()
 banner()
 about(sys.argv[1])
-for t in "ABOUT STACK PROJECTS BRANDS PLAY STATS ACTIVITY TROPHIES CONTRIBUTIONS CONNECT".split():
+for t in "ABOUT STACK PROJECTS BRANDS STATS ACTIVITY TROPHIES CONTRIBUTIONS CONNECT".split():
     section(t)
