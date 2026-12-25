@@ -9,7 +9,7 @@
 <br/><br/>
 
 <a href="https://luwan.io"><img src="https://img.shields.io/badge/luwan.io-VISIT-2563eb?style=for-the-badge&labelColor=1a1b27" alt="luwan.io" /></a>
-<img src="https://img.shields.io/badge/Discord-neon.real-7c3aed?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a1b27" alt="Discord" />
+<a href="https://discord.com/users/1305579806557208657"><img src="https://img.shields.io/badge/Discord-neon.real-7c3aed?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a1b27" alt="Discord" /></a>
 <a href="https://github.com/Rathio12?tab=repositories"><img src="https://img.shields.io/badge/GitHub-REPOSITORIES-0e7490?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b27" alt="Repositories" /></a>
 <a href="https://github.com/Rathio12?tab=followers"><img src="https://img.shields.io/badge/GitHub-FOLLOWERS-4f46e5?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b27" alt="Followers" /></a>
 
@@ -26,6 +26,10 @@
 <br/>
 
 <img src="./ascii/neofetch.svg" width="100%" alt="neeon@luwan: Software Developer at LuwanIO, Germany. Focus: performance. Languages: JS, TS, Python, Rust, Go, C, C#. Discord: neon.real" />
+
+<br/>
+
+<img src="./ascii/now.svg" width="100%" alt="What I am working on now" />
 
 <br/><br/>
 
@@ -153,6 +157,10 @@
 
 <br/>
 
+<a href="https://github.com/Rathio12?tab=repositories"><img src="./ascii/latest.svg" width="100%" alt="My latest releases and commits" /></a>
+
+<br/>
+
 <img src="./activity-graph.svg" width="100%" alt="Activity graph" />
 
 <br/><br/>
@@ -178,7 +186,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Discord-neon.real-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a1b27" alt="Discord: neon.real" />
+<a href="https://discord.com/users/1305579806557208657"><img src="https://img.shields.io/badge/Discord-neon.real-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a1b27" alt="Discord: neon.real" /></a>
 <a href="https://github.com/Rathio12"><img src="https://img.shields.io/badge/GitHub-Rathio12-2563eb?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b27" alt="GitHub: Rathio12" /></a>
 
 <br/>
